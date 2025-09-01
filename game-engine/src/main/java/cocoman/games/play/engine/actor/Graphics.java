@@ -1,0 +1,16 @@
+package cocoman.games.play.engine.actor;
+
+import cocoman.games.play.window.Canvas;
+
+
+/**
+ * Represents a drawable element.
+ */
+public interface Graphics {
+
+    /**
+     * Renders itself on specified canvas.
+     * @param canvas target, not null
+     */
+    void draw(Canvas canvas);
+}
